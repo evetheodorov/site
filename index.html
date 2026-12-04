@@ -1,24 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hello</title>
-
+  <title>蓝海导航 | BluSea Navigation</title>
+  <meta name="description" content="持续收录中，个人常用站点">
+  <link rel="icon" href="./favicon.ico?v=3" type="image/x-icon">
+  <link rel="shortcut icon" href="./favicon.ico?v=3" type="image/x-icon">
   <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
-  <h1 class="heading">Hello World!</h1>
+  <!-- 顶部导航区域 -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="header-top">
+        <div class="header-brand">
+          <span class="header-logo" aria-hidden="true">
+            <img class="header-logo__img" src="./favicon.ico?v=3" alt="">
+          </span>
+          <div>
+            <h1 id="site-title" class="header-heading">蓝海导航</h1>
+            <p id="site-subtitle" class="header-subtitle">持续收录中，个人常用站点</p>
+          </div>
+        </div>
+      </div>
 
-  <p class="description">This is my first page.</p>
+      <div class="header-search">
+        <span class="header-search__icon" aria-hidden="true">🔍</span>
+        <input
+          id="search-input"
+          class="header-search__input"
+          type="search"
+          placeholder="搜索网站名称、简介、网址或标签（按 / 聚焦）..."
+          autocomplete="off"
+          aria-label="搜索网站"
+        >
+        <kbd class="header-search__kbd">/</kbd>
+      </div>
 
-  <div class="code-wrapper">
-    <code>console.log('Hello World!')</code>
-  </div>
+      <div class="header-controls">
+        <nav id="category-tabs" class="header-tabs" aria-label="分类筛选"></nav>
+        <div class="header-columns" aria-label="每行展示数量">
+          <span class="header-columns__label">每行展示</span>
+          <div id="column-selector" class="header-columns__group" role="group" aria-label="选择每行展示数量"></div>
+        </div>
+      </div>
+    </div>
+  </header>
 
-  <script src="./js/script.js"></script>
+  <!-- 主体内容区域 -->
+  <main class="container main">
+    <div id="nav-container" class="main-content"></div>
+
+    <div id="empty-state" class="main-empty" hidden>
+      <p class="main-empty__icon">🌊</p>
+      <p class="main-empty__title">没有找到匹配的网站</p>
+      <p class="main-empty__desc">试试更换搜索关键词，或切换其他分类查看。</p>
+    </div>
+  </main>
+
+  <!-- 底部栏区域 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copyright">Copyright &copy; 2026 蓝海导航. All Rights Reserved.</p>
+      <p class="footer-uptime" aria-live="off">
+        <span class="footer-uptime__dot" aria-hidden="true"></span>
+        <span>网站已运行</span>
+        <time id="uptime-clock" class="footer-uptime__clock">00:00:00</time>
+      </p>
+    </div>
+  </footer>
+
+  <script src="./js/sites.js"></script>
+  <script src="./js/main.js"></script>
 </body>
 
 </html>
