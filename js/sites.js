@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
       id: 'ai',
       name: 'AI 与效率工具',
       icon: '✨',
-      collapseLimit: 6,
+      collapseLimit: 9,
       items: [
         {
           name: 'Google Translate',
@@ -44,6 +44,24 @@ window.SITE_CONFIG = {
           tags: ['效率', '笔记']
         },
         {
+          name: 'CloudConvert',
+          url: 'https://cloudconvert.com/',
+          desc: '强大的在线文件格式转换工具，支持字体、音视频与文档转换',
+          tags: ['格式转换', '字体', '工具']
+        },
+        {
+          name: 'Grok',
+          url: 'https://grok.com/',
+          desc: 'xAI 推出的实时联网对话式人工智能助手',
+          tags: ['AI', 'xAI']
+        },
+        {
+          name: '豆包',
+          url: 'https://www.doubao.com/',
+          desc: '字节跳动旗下的多功能 AI 对话与创作助手',
+          tags: ['AI', '字节跳动']
+        },
+        {
           name: 'Gemini',
           url: 'https://gemini.google.com',
           desc: 'Google 多模态人工智能助手',
@@ -60,14 +78,14 @@ window.SITE_CONFIG = {
           url: 'https://claude.ai',
           desc: 'Anthropic 智能写作与编程助手',
           tags: ['AI', '编程']
-        }        
+        }
       ]
     },
     {
       id: 'dev',
       name: '开发与技术',
       icon: '💻',
-      collapseLimit: 6,
+      collapseLimit: 9,
       items: [
         {
           name: 'GitHub',
@@ -86,6 +104,18 @@ window.SITE_CONFIG = {
           url: 'https://stackoverflow.com',
           desc: '全球程序员技术问答社区',
           tags: ['问答', '论坛']
+        },
+        {
+          name: 'Can I use',
+          url: 'https://caniuse.com/',
+          desc: '查询 CSS、JS 与 HTML 特性在各浏览器中的兼容性支持',
+          tags: ['前端', '兼容性']
+        },
+        {
+          name: 'NameSilo',
+          url: 'https://www.namesilo.com/',
+          desc: '高性价比域名注册、续费与免费隐私保护服务商',
+          tags: ['域名', '建站']
         }
       ]
     },
@@ -93,7 +123,7 @@ window.SITE_CONFIG = {
       id: 'assets',
       name: '素材',
       icon: '🎬',
-      collapseLimit: 12,
+      collapseLimit: 9,
       items: [
         {
           name: 'Pixabay',
@@ -166,14 +196,14 @@ window.SITE_CONFIG = {
           url: 'https://freesound.org',
           desc: '全球创作者共享的开放音效与采样库',
           tags: ['音频', '音效']
-        }        
+        }
       ]
     },
     {
       id: 'social',
       name: '社交与视频',
       icon: '💬',
-      collapseLimit: 6,
+      collapseLimit: 9,
       items: [
         {
           name: 'X',
@@ -200,6 +230,18 @@ window.SITE_CONFIG = {
           tags: ['短视频', '娱乐']
         },
         {
+          name: '百度贴吧',
+          url: 'https://tieba.baidu.com/',
+          desc: '百度旗下围绕各类兴趣主题的中文交流社区',
+          tags: ['社区', '论坛']
+        },
+        {
+          name: '知乎',
+          url: 'https://www.zhihu.com/',
+          desc: '中文互联网高质量问答社区与原创内容分享平台',
+          tags: ['问答', '社区']
+        },
+        {
           name: 'Instagram',
           url: 'https://www.instagram.com',
           desc: 'Meta 旗下图片、Reels 短视频社交平台',
@@ -210,6 +252,12 @@ window.SITE_CONFIG = {
           url: 'https://www.tiktok.com',
           desc: '全球热门短视频创作与娱乐社交平台',
           tags: ['短视频', '国际']
+        },
+        {
+          name: 'IMDb',
+          url: 'https://www.imdb.com/',
+          desc: '全球权威电影、剧集与影人资料及评分库（不提供在线播放）',
+          tags: ['影视', '数据库']
         }
       ]
     },
@@ -217,7 +265,7 @@ window.SITE_CONFIG = {
       id: 'news',
       name: '资讯',
       icon: '🌐',
-      collapseLimit: 6,
+      collapseLimit: 9,
       items: [
         {
           name: 'Reuters',
@@ -273,7 +321,7 @@ window.SITE_CONFIG = {
       id: 'design',
       name: '设计与灵感',
       icon: '🎨',
-      collapseLimit: 6,
+      collapseLimit: 9,
       items: [
         {
           name: 'Figma',
